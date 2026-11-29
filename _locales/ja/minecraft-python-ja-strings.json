@@ -64,5 +64,7 @@
   "CompassDirection.East|block": "東",
   "CompassDirection.West|block": "西",
   "Effect.Levitation|block": "浮遊",
-  "Effect.Regeneration|block": "再生"
+  "Effect.Regeneration|block": "再生",
+  "agent.collect|block": "エージェントが %block=minecraftItem を拾う",
+  "agent.transfer|block": "エージェントの持ち物を移す|%quantity 個|スロット %srcSlot から|スロット %destinationSlot へ"
 }

@@ -90,5 +90,11 @@
   "player.teleport": "プレイヤーを指定した場所へ移動します。",
   "player.teleport|param|to": "移動先の座標",
   "Position.getValue": "位置からx・y・zのどれか1つの値を取り出します。yは高さです。",
-  "Position.getValue|param|direction": "取り出す座標の軸"
+  "Position.getValue|param|direction": "取り出す座標の軸",
+  "agent.collect": "エージェントの近くに落ちている、指定した種類のブロックやアイテムを拾います。ブロックを集めるときは、先にこわしてから使ってね。",
+  "agent.collect|param|block": "拾いたいブロックやアイテムの種類",
+  "agent.transfer": "エージェントの持ち物を、別のスロットへ移します。個数、取り出す場所、移す先の順に指定します。",
+  "agent.transfer|param|quantity": "移す個数",
+  "agent.transfer|param|sourceSlot": "取り出すスロット番号（1〜27）",
+  "agent.transfer|param|destinationSlot": "移す先のスロット番号（1〜27）"
 }
