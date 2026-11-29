@@ -11,7 +11,7 @@ pos(0, 0, 0)
 loops.pause(100)
 agent.move(FORWARD, 5)
 agent.get_position()
-gameplay.title(mobs.target(NEAREST_PLAYER), "Congratulations!", "You won!")
+gameplay.title(mobs.target(NEAREST_PLAYER), "おめでとう！", "クリアです！")
 mobs.target(NEAREST_PLAYER)
 player.say("HI")
 if True:
@@ -98,5 +98,5 @@ player.execute("scoreboard players set @p score 15")
 [命令やブロックの使い方を日本語で見る](https://github.com/komoriyuta/minecraft-python-ja/blob/main/HELP.md)
 
 ```package
-minecraft-python-ja=github:komoriyuta/minecraft-python-ja
+minecraft-python-ja=github:komoriyuta/minecraft-python-ja#v1.0.1
 ```

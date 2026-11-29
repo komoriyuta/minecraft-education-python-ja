@@ -1,6 +1,6 @@
 {
   "name": "minecraft-python-ja",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Python入門のやさしい日本語教材と、授業で使う命令の日本語ヘルプ",
   "dependencies": {
     "core": "*"

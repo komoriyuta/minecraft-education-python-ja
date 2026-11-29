@@ -5,7 +5,7 @@
 ```python
 agent.move(FORWARD, 5)
 pos(0, 0, 0)
-player.say("Finished")
+player.say("できました")
 agent.place(LEFT)
 agent.inspect(AgentInspection.BLOCK, DOWN)
 agent.turn(RIGHT_TURN)
@@ -37,5 +37,5 @@ while True:
 [命令やブロックの使い方を日本語で見る](https://github.com/komoriyuta/minecraft-python-ja/blob/main/HELP.md)
 
 ```package
-minecraft-python-ja=github:komoriyuta/minecraft-python-ja
+minecraft-python-ja=github:komoriyuta/minecraft-python-ja#v1.0.1
 ```

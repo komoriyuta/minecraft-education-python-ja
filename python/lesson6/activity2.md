@@ -52,5 +52,5 @@ agent.turn(LEFT_TURN)
 [命令やブロックの使い方を日本語で見る](https://github.com/komoriyuta/minecraft-python-ja/blob/main/HELP.md)
 
 ```package
-minecraft-python-ja=github:komoriyuta/minecraft-python-ja
+minecraft-python-ja=github:komoriyuta/minecraft-python-ja#v1.0.1
 ```
