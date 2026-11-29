@@ -1,6 +1,6 @@
-# Minecraft Python入門 日本語教材
+# Minecraft Education やさしい日本語教材
 
-Python Coding Courseのレッスン1〜10で使うMakeCode教材です。説明、ヒント、コードの案内文を、短くわかりやすい日本語にしています。
+Python Coding Course（10レッスン）、ブロック入門（6レッスン）、Python Islands（6ワールドと同梱の発展課題）で使うMakeCode教材です。説明、ヒント、コードの案内文を、短くわかりやすい日本語にしています。
 
 [命令とブロックの日本語ヘルプ](HELP.md)
 
@@ -20,7 +20,7 @@ Python Coding Courseのレッスン1〜10で使うMakeCode教材です。説明�
 
 ## 翻訳の範囲
 
-- 41ページの教材（ワールドが参照する38ページと、レッスン9の個別教材3ページ）
+- Python入門41ページ、ブロック入門21ページ、Pythonの島66ページ、日本語の手引き1ページ
 - 課題の説明、ヒント、コード内の案内コメント
 - 授業で使う命令のブロック名、方向、引数の説明、ツールチップ
 - 日本語で開く設定と、命令・ブロックの補助ヘルプ
@@ -31,4 +31,10 @@ MakeCode本体のホーム画面や、Microsoftの外部ヘルプサイトは、
 
 [Mojang/EducationContent](https://github.com/Mojang/EducationContent/tree/d6f2043b27dfd6bf4abdcc01e1c58cd280f3cf41/python) の日本語訳です。元の教材の権利は原著作者に帰属します。MicrosoftやMojangの公式翻訳ではありません。
 
-ワールドのデータ、画像、保存データは含みません。
+ワールドファイル、テクスチャ、保存データは含みません。教材の場所を示す画像は、配布元の公開画像を参照しています。英語のフローチャートは、日本語の手順に置き換えています。
+
+Pythonの島の元教材は [CausewayDigital/Minecraft-EE-MakeCode](https://github.com/CausewayDigital/Minecraft-EE-MakeCode/tree/fae34b2b4137cbfd6eb3a92da5f248e2589fc5a3/tutorials/python-islands) です。元の教材の権利は原著作者に帰属します。
+
+[ブロック入門を開く](https://minecraft.makecode.com/?lang=ja#tutorial:github:komoriyuta/minecraft-education-python-ja/block-ja/coding-fun/lesson-1/agent-move) ／ [Pythonの島を開く](https://minecraft.makecode.com/?lang=ja#tutorial:github:komoriyuta/minecraft-education-python-ja/islands-ja/island-1/lake/lake_1)
+
+地面の危険判定のTrue/Falseの説明、rangeの回数、関数名の表記を、教材の実装に合わせて補正しています。

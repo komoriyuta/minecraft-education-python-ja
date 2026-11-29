@@ -155,3 +155,58 @@ move_and_collect()
 - `My_list` と `my_list` のように、大文字と小文字が違うと別の名前になります。
 - 引用符で囲まれた練習用コードは、課題の指示に合わせて外側の引用符を外します。
 - チャットに表示された英単語は、問題の判定に使うことがあります。名前のつづりは変えずに使いましょう。
+
+## ブロック入門で使う命令
+
+| 命令 | 使い方 |
+|---|---|
+| `player.on_chat("1", 関数名)` | チャットで `1` と入力すると、その関数を動かします。ブロックでは「チャットで〜と入力したとき」を使います。 |
+| `agent.set_item(OAK_PLANKS, 64, 1)` | スロット1にオークの板材を64個用意します。 |
+| `agent.get_item_count(1)` | スロット1に何個あるか調べます。 |
+| `agent.collect_all()` | 近くに落ちているアイテムを集めます。 |
+| `agent.till(DOWN)` | 下の土を耕します。 |
+| `agent.place(DOWN)` | 選んでいる持ち物を下に置きます。種なら、耕した土に植えられます。 |
+
+「くりかえし」の中に、別の「くりかえし」を入れることを **入れ子** といいます。たとえば、1辺を作る処理を4回くりかえすと、四角い囲いを作れます。
+
+## Pythonの島で使う命令
+
+| 命令 | 使い方 |
+|---|---|
+| `agent.teleport(world(0, 64, 0), NORTH)` | 指定した座標へ動かし、北を向かせます。 |
+| `agent.get_position()` | エージェントの今いる座標を調べます。 |
+| `player.position()` | 自分の今いるワールド座標を調べます。 |
+| `位置.get_value(Axis.Y)` | 座標から高さだけを取り出します。 |
+| `player.on_travelled(WALK, 関数名)` | 歩くたびに、その関数を動かします。`BOUNCE` なら、はねたときです。 |
+| `mobs.apply_effect(LEVITATION, mobs.target(NEAREST_PLAYER), 1, 1)` | いちばん近いプレイヤーに、1秒間、強さ1の浮遊をつけます。 |
+| `blocks.replace(ICE, LAKE_WATER, pos(-1, -1, -1), pos(1, -1, 1))` | 足もとのまわりの湖の水を、氷に変えます。 |
+
+次の特別な関数は、対応する課題の中だけで使えます。
+
+| 課題 | 関数と意味 |
+|---|---|
+| 島2・農場 | `agent.approve()` は小麦として認める、`agent.reject()` はニンジンを取り除く。 |
+| 島2・森 | `agent.is_nest()` は巣があるか調べる、`agent.harvest()` は木材を集める、`agent.next_location()` は次の枝へ進む。 |
+| 島2・鉱山 | `agent.check_ground_unstable()` は危険なら `True`、安全なら `False`。危険なら `agent.alert()` で知らせる。 |
+| 島2・かじ屋 | `blacksmith.purity(FORWARD)` で純度を調べ、`accept()` で使える印、`deny()` で使えない印をつける。 |
+| 島3・図書館 | `agent.check_book_on_shelf(FORWARD)` で本を探し、`agent.mark_book(FORWARD)` で棚に印をつける。 |
+| 島4・農場 | `agent.check_flower(DOWN)` で花の種類を調べる。 |
+| 島4・鉱山 | `agent.check_ore(FORWARD)` で鉱石を調べ、`agent.mark_diamond()` か `agent.mark_bin()` で印をつける。 |
+| 島5・塔 | `agent.draw_square(3)` で幅3の正方形を作る。`build_tower()` は自分で作る関数。 |
+| 島5・信号 | `decode(info)` を自分で作り、a→1、b→2、c→3、d→4、それ以外→0を返す。 |
+| 島5・配線 | `positions.correct_location(loc)` で置く場所を調整し、`agent.place_wire(DOWN)` で線を置く。 |
+| 島6・化石 | `agent.is_fossil_below()` で化石を探し、座標のリストを `scientist.check(coordinates)` に渡す。 |
+| 島6・植物 | `scientist.get_hydration(block)` は水分、`get_nutrition(block)` は栄養、`get_strength(block)` は丈夫さ。結果のリストを `scientist.submit(...)` に渡す。 |
+| 島6・ロケット | `agent.accept()` で使える印、`agent.deny()` で修理の印をつける。 |
+| 島6・滑走路 | `runway.get_runway_design()` で設計図を取り出し、`agent.return_agent()` で左端へ戻す。 |
+
+## よく使うPythonの書き方
+
+- `=` は値を入れる、`==` は同じか調べる記号です。
+- `if` は条件に合うとき、`elif` は別の条件に合うとき、`else` はどれにも合わないときの処理です。
+- `for i in range(3):` は、iを0、1、2と変えて3回くりかえします。最後の3は含みません。
+- `while 条件:` は、条件が正しい間くりかえします。条件が変わらないと止まらないので、移動や数の更新を忘れずに。
+- `def 名前():` は関数を作る書き方です。中の行は空白4つで右へずらします。
+- `items = []` は空のリスト、`items.append(値)` は最後に追加、`値 in items` はリストにあるかの確認です。
+
+赤い下線が出たら、大文字・小文字、かっこ、コロン、行のはじめの空白を見直してね。課題には、直すためにわざと未完成にしてあるコードもあります。
