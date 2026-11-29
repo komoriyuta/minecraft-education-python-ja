@@ -1,0 +1,7 @@
+*.mcworld
+*.mctemplate
+*.zip
+world/
+translated/
+db/
+.DS_Store
