@@ -29,7 +29,7 @@ namespace agent {
         agent.setSlot(2)
         agent.place(UP)
     }
-    
+
 }
 ```
 
@@ -46,7 +46,7 @@ namespace agent {
 ## エージェントを動かそう
 
 **白い目印がある最初の種まで、エージェントを前に3ブロック動かそう。**
-   
+
 **まだコードは実行しないでね！**
 
 ```python
@@ -140,5 +140,5 @@ else:
 `||logic:else||` ができたら、何度か実行して畑の端まで進もう。4か所を全部調べたら、ピーターに話しかけてね。
 
 ```package
-minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.0
+minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.1
 ```

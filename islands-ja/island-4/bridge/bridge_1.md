@@ -95,5 +95,5 @@ agent.place(DIRECTION)
 - `DIRECTION`：ブロックを置く方向です。FORWARD（前）、BACK（後ろ）、LEFT（左）、RIGHT（右）、UP（上）、DOWN（下）が使えます。
 
 ```package
-minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.0
+minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.1
 ```

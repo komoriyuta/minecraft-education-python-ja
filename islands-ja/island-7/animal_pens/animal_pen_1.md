@@ -20,7 +20,7 @@
 > 5. 終わり
 
 ## 動物を出そう ― 1
-   
+
 > **処理の流れ**
 >
 > 1. 始める
@@ -48,7 +48,7 @@ mobs.spawn(COW, player.position())
 > 4. ヒツジを出す
 > 5. 終わり
 次の部分もコードにしよう。困ったらヒントを見てね。
-   
+
 ### ~ tutorialhint
 次の例では、プレイヤーのいる場所に牛を出します。
 ブタとヒツジも出してみよう。
@@ -80,9 +80,9 @@ for i in range(3):
     rand_num = random.randint(1, 10)
     for i in range(rand_num):
         mobs.spawn(COW, player.position())
-        
+
 ```
 
 ```package
-minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.0
+minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.1
 ```

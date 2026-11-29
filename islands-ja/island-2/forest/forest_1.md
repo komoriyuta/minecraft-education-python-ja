@@ -114,5 +114,5 @@ if(agent.is_nest()){
 コードができたら、必要な木材が集まるまで何度か実行しよう。鳥の巣はこわさないでね！
 
 ```package
-minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.0
+minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.1
 ```

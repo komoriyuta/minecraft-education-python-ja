@@ -138,5 +138,5 @@ def build_tower():
 できたら実行しよう。建築の人たちがエージェントで塔を作ってくれるよ。
 
 ```package
-minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.0
+minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.1
 ```

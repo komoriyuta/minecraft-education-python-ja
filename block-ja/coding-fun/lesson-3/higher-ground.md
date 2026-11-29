@@ -2,7 +2,7 @@
 ### @codeStart players set @s makecode 0
 ### @codeStop players set @s makecode 1
 
-### @hideIteration false 
+### @hideIteration false
 ### @explicitHints 1
 
 
@@ -32,10 +32,10 @@ player.onChat("tower", function () {
     agent.move(DOWN, 10)
 })
 
-``` 
+```
 
 
 
 ```package
-minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.0
+minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.1
 ```

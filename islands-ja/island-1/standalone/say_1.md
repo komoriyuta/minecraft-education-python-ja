@@ -16,7 +16,7 @@ Pythonの `||player:say()||` を使ってみよう。この命令は、自分か
 
 たとえば、次のように書くと、
 
-`||player:player.say("Hello world!")||`
+`||player:player.say("こんにちは、世界！")||`
 
 次のように表示されます。
 > チャットに「こんにちは、世界！」と表示されます。
@@ -60,5 +60,5 @@ player.say(5)
 **Esc** キーでコードの画面を閉じて、変数のレッスンを探そう。
 
 ```package
-minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.0
+minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.1
 ```

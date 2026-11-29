@@ -117,5 +117,5 @@ if(blacksmith.purity(FORWARD) <= 3):
 コードができたら、鉄を全部調べ終えるまで、何度も動かしてみよう！
 
 ```package
-minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.0
+minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.1
 ```

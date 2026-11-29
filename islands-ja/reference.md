@@ -18,5 +18,5 @@
 今の課題の説明とヒントを読み直そう。赤い下線が出たら、大文字と小文字、かっこ、コロン、行のはじめの空白を確かめてね。[命令ごとの日本語ヘルプ](https://github.com/komoriyuta/minecraft-education-python-ja/blob/main/HELP.md)も使えます。
 
 ```package
-minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.0
+minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.1
 ```

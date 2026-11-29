@@ -52,5 +52,5 @@ agent.move(FORWARD, 1)
 **`||agent:agent.move(DIRECTION, DISTANCE)||` を使って、金のブロックまで進ませよう。**
 
 ```package
-minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.0
+minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.1
 ```

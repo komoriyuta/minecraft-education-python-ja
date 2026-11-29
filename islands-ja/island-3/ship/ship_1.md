@@ -33,7 +33,7 @@ for (let count = 0; count < 5; count++){
 }
 ```
 
-このコードは `player.say("hello")` を5回実行します。
+このコードは `player.say("こんにちは")` を5回実行します。
 
 ## 船のハッチをおおおう @showdialog
 
@@ -55,5 +55,5 @@ for (let count = 0; count < 6; count++){
 ```
 
 ```package
-minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.0
+minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.1
 ```

@@ -18,18 +18,18 @@ player.onChat("run", function () {
     agent.turn(LEFT_TURN)
     agent.move(FORWARD, 1)
     while (!(agent.detect(AgentDetection.Block, FORWARD))) {
-    	
+
     }
     agent.place(FORWARD)
     agent.destroy(FORWARD)
     agent.setItem(GRASS, 1, 1)
     for (let index = 0; index < 4; index++) {
-    	
+
     }
 })
 
-``` 
+```
 
 ```package
-minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.0
+minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.1
 ```

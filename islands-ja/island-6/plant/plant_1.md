@@ -21,15 +21,15 @@ namespace scientist {
         if (plant == ORANGE_TULIP) {
             return "水分：8"
         }
-        
+
         if (plant == OAK_SAPLING) {
             return "水分：3"
         }
-        
+
         if (plant == 32) {
             return "水分：0"
         }
-        
+
         return "不明：0"
     }
 
@@ -41,15 +41,15 @@ namespace scientist {
         if (plant == ORANGE_TULIP) {
             return "栄養：4"
         }
-        
+
         if (plant == OAK_SAPLING) {
             return "栄養：5"
         }
-        
+
         if (plant == 32) {
             return "栄養：7"
         }
-        
+
         return "不明：0"
     }
 
@@ -61,15 +61,15 @@ namespace scientist {
         if (plant == ORANGE_TULIP) {
             return "丈夫さ：3"
         }
-        
+
         if (plant == OAK_SAPLING) {
             return "丈夫さ：5"
         }
-        
+
         if (plant == 32) {
             return "丈夫さ：6"
         }
-        
+
         return "不明：0"
     }
 
@@ -84,7 +84,7 @@ namespace scientist {
             player.say("正しいブロックを見ているか確かめてね")
             return
         }
-        
+
         let proof: any[] = [block, getHydration(block), getNutrition(block), getStrength(block)]
 
         if (answer[0] == proof[0] && answer[1] == proof[1] && answer[2] == proof[2] && answer[3] == proof[3]) {
@@ -99,7 +99,7 @@ namespace scientist {
             player.say("情報が合わないみたい。もう一度確かめてね")
         }
     }
-    
+
 }
 ```
 
@@ -165,5 +165,5 @@ scientist.submit(plant_info)
 ```
 
 ```package
-minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.0
+minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.1
 ```

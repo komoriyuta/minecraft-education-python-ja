@@ -2,7 +2,7 @@
 ### @codeStart players set @s makecode 0
 ### @codeStop players set @s makecode 1
 
-### @hideIteration true 
+### @hideIteration true
 ### @explicitHints 1
 
 
@@ -18,11 +18,11 @@
 player.onChat("hazing", function () {
     agent.setItem(TRIPWIRE, 64, 1)
     while (!(agent.detect(AgentDetection.Block, FORWARD))) {
-    	
+
     }
 })
 
-``` 
+```
 ```ghost
 player.onChat("hazing", function () {
     agent.setItem(TRIPWIRE, 64, 1)
@@ -34,5 +34,5 @@ player.onChat("hazing", function () {
 ```
 
 ```package
-minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.0
+minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.1
 ```

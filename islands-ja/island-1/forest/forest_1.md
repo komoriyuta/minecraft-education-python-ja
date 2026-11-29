@@ -41,5 +41,5 @@ agent.place(FORWARD)
 はしごを登って、煙の正体を調べよう！
 
 ```package
-minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.0
+minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.1
 ```

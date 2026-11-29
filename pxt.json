@@ -1,6 +1,6 @@
 {
   "name": "minecraft-python-ja",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Minecraftのブロック入門・Python入門・Pythonの島を学ぶ、やさしい日本語の教材とヘルプ",
   "dependencies": {
     "core": "*"

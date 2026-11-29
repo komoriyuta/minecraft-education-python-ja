@@ -83,5 +83,5 @@ player.on_travelled(BOUNCE, on_jump)
 `LEVITATION` のあとに、いちばん近いプレイヤーへ `REGENERATION`（再生）をつけよう。
 
 ```package
-minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.0
+minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.1
 ```

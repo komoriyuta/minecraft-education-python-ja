@@ -2,7 +2,7 @@
 ### @codeStart players set @s makecode 0
 ### @codeStop players set @s makecode 1
 
-### @hideIteration true 
+### @hideIteration true
 ### @explicitHints 1
 
 
@@ -13,7 +13,7 @@
 
 #### ~ tutorialhint
 **くりかえし** を2つ使い、一方をもう一方の中に入れよう。
- 
+
 ```ghost
 player.onChat("bamboo", function () {
     for (let index = 0; index < 3; index++) {
@@ -28,5 +28,5 @@ player.onChat("bamboo", function () {
 
 
 ```package
-minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.0
+minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.1
 ```

@@ -2,7 +2,7 @@
 ### @codeStart players set @s makecode 0
 ### @codeStop players set @s makecode 1
 
-### @hideIteration true 
+### @hideIteration true
 ### @flyoutOnly 1
 ### @explicitHints 1
 
@@ -18,8 +18,8 @@ player.onChat("last", function () {
     agent.move(FORWARD, 1)
     agent.turn(LEFT_TURN)
 })
-```  
+```
 
 ```package
-minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.0
+minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.1
 ```

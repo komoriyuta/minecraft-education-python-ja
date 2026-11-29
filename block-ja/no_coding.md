@@ -1,5 +1,5 @@
 ### @preferredEditor blocks
-### @hideIteration true 
+### @hideIteration true
 ### @flyoutOnly 1
 ### @explicitHints 1
 
@@ -14,5 +14,5 @@ player.onChat("run", function () {
 ```
 
 ```package
-minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.0
+minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.1
 ```

@@ -22,7 +22,7 @@ player.say(my_variable)
 
 変数を作るには、次のように書きます。
 
-`||variables:my_variable = "Hello world"||`
+`||variables:my_variable = "こんにちは、世界"||`
 
 
 動かして、何が起きるか見てみよう。`" "` の中の文章も変えてみてね。
@@ -32,21 +32,21 @@ player.say(my_variable)
 
 一度作った **変数** の中身も、同じ書き方で変えられます。たとえば、
 
-`||variables:my_variable = "Hello"||`
+`||variables:my_variable = "こんにちは"||`
 
-次の行を書くと、`"Hello"` が `"World"` に変わります。
+次の行を書くと、`"こんにちは"` が `"世界"` に変わります。
 
-`||variables:my_variable = "World"||`
+`||variables:my_variable = "世界"||`
 
 変数を作る行と `||player:player.say(STRING)||` の間に新しい行を加え、`||my_variable||` の中身を変えてみよう。
 
 ```python
 
-my_variable = "Hello"
+my_variable = "こんにちは"
 
-// 次の行で、変数の中身を "Hello" から "World" に変えます
+// 次の行で、変数の中身を "こんにちは" から "世界" に変えます
 
-my_variable = "World"
+my_variable = "世界"
 
 ```
 
@@ -68,5 +68,5 @@ Pythonでは、文字列・整数・小数・真偽値などを入れて、プ�
 **課題クリア！**
 
 ```package
-minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.0
+minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.1
 ```

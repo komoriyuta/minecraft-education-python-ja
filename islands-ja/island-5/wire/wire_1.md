@@ -135,5 +135,5 @@ def on_travelled_walk():
 実行したら、橋の右側の道をゆっくり歩こう。エージェントがついてきて線を置きます。**発電所の外部接続口** から始めてね。
 
 ```package
-minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.0
+minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.1
 ```

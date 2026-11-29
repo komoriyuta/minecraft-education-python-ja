@@ -13,5 +13,5 @@
 集めた木材を鉱山へ運び、王冠に使う金を手に入れよう。
 
 ```package
-minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.0
+minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.1
 ```

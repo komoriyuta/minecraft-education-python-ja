@@ -82,5 +82,5 @@ agent.move(UP, 3)
 **外側にもう1つ ``||loops:for||`` を作り、穴を調べる処理を `3回` くりかえそう。毎回、最後に前へ進むようにしてね。**
 
 ```package
-minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.0
+minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.1
 ```

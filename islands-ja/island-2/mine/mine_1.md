@@ -91,5 +91,5 @@ if (agent.check_ground_unstable()){
 コードができたら、砂利を1つずつ調べて、不安定な場所を探そう。
 
 ```package
-minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.0
+minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.1
 ```

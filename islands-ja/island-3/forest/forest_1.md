@@ -92,5 +92,5 @@ for (let count = 0; count < 12; count++){
 縦の1列を取り除けたら、残りの列のいちばん下へ動かして、全部取り除こう。
 
 ```package
-minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.0
+minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.1.1
 ```
