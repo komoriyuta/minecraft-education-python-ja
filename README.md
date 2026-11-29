@@ -41,8 +41,10 @@ Pythonの島の元教材は [CausewayDigital/Minecraft-EE-MakeCode](https://gith
 
 ## ブロックで宇宙探検（Block 2）
 
-[最初の課題を開く](https://minecraft.makecode.com/?lang=ja#tutorial:github:komoriyuta/minecraft-education-python-ja/block-ja/coding-fun/lesson-7/material_detect)
+[最初の課題を開く](https://minecraft.makecode.com/?lang=ja#tutorial:github:komoriyuta/minecraft-education-space-ja/block-ja/coding-fun/lesson-7/material_detect)
 
 ワールドのレッスン1〜6は、元教材の `coding-fun/lesson-7`〜`lesson-12` に対応します。まちがいを直す課題と、1回だけ試す課題は、元の判定やコードを保っています。
 
 元教材の読み込みを妨げていた3点も修正しました。3D移動の開始コードに閉じ括弧を補い、自由制作の余分な閉じ括弧を取り除き、鉱石を調べる参考コードの定数を `IRON_ORE`・`GOLD_ORE`・`DIAMOND_ORE`・`EMERALD_ORE` にそろえています。
+
+宇宙編のワールドは、MakeCodeの古いキャッシュを避けるため、[宇宙編専用リポジトリ](https://github.com/komoriyuta/minecraft-education-space-ja)を参照します。ここにも教材の写しを残しています。
