@@ -30,8 +30,8 @@ while True:
 4つの式をコードで計算しましょう。答えが **1** ならダイヤモンドブロック、**0** なら土ブロックを置きます。道を作って、エージェントを金ブロックまで進ませましょう。
 
 
-[命令やブロックの使い方を日本語で見る](https://github.com/komoriyuta/minecraft-python-ja/blob/main/HELP.md)
+[命令やブロックの使い方を日本語で見る](https://github.com/komoriyuta/minecraft-education-python-ja/blob/main/HELP.md)
 
 ```package
-minecraft-python-ja=github:komoriyuta/minecraft-python-ja#v1.0.2
+minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.0.3
 ```

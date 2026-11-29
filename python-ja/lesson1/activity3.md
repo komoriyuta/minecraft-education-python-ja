@@ -18,8 +18,8 @@ player.say(1+1)
 このコードを動かすと、答えの **2** が表示されます。同じように画面の式を計算して、正しい答えのボタンを押しましょう。
 
 
-[命令やブロックの使い方を日本語で見る](https://github.com/komoriyuta/minecraft-python-ja/blob/main/HELP.md)
+[命令やブロックの使い方を日本語で見る](https://github.com/komoriyuta/minecraft-education-python-ja/blob/main/HELP.md)
 
 ```package
-minecraft-python-ja=github:komoriyuta/minecraft-python-ja#v1.0.2
+minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.0.3
 ```

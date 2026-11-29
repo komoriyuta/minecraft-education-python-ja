@@ -61,8 +61,8 @@ agent.inspect(AgentInspection.BLOCK, DIRECTION) == BLOCK_TYPE
 // エージェントを前へ動かそう｜パート 1
 ```
 
-[命令やブロックの使い方を日本語で見る](https://github.com/komoriyuta/minecraft-python-ja/blob/main/HELP.md)
+[命令やブロックの使い方を日本語で見る](https://github.com/komoriyuta/minecraft-education-python-ja/blob/main/HELP.md)
 
 ```package
-minecraft-python-ja=github:komoriyuta/minecraft-python-ja#v1.0.2
+minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.0.3
 ```

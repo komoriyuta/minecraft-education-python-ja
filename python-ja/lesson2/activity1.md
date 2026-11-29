@@ -14,8 +14,8 @@ blocks.place(GRASS_BLOCK, pos(0, 0, 0))
 
 まちがった場所に置いたら、案内役に話しかけて **「もう一度やってみる」** を選びます。置いたブロックを消して、やり直せます。
 
-[命令やブロックの使い方を日本語で見る](https://github.com/komoriyuta/minecraft-python-ja/blob/main/HELP.md)
+[命令やブロックの使い方を日本語で見る](https://github.com/komoriyuta/minecraft-education-python-ja/blob/main/HELP.md)
 
 ```package
-minecraft-python-ja=github:komoriyuta/minecraft-python-ja#v1.0.2
+minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.0.3
 ```

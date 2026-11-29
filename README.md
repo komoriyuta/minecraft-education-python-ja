@@ -8,7 +8,7 @@ Python Coding Courseのレッスン1〜10で使うMakeCode教材です。説明�
 
 日本語版ワールドでCキーを押すと、今の課題を開けます。ワールドファイルは、このリポジトリでは配布していません。
 
-[レッスン1の課題1を開く](https://minecraft.makecode.com/?lang=ja#tutorial:github:komoriyuta/minecraft-python-ja/python-ja/lesson1/activity1)
+[レッスン1の課題1を開く](https://minecraft.makecode.com/?lang=ja#tutorial:github:komoriyuta/minecraft-education-python-ja/python-ja/lesson1/activity1)
 
 ## コードの読み方
 

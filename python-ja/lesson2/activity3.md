@@ -16,8 +16,8 @@ blocks.block_with_data(GRASS_BLOCK, 0)
 壁の表示で、東・西・南・北を確かめましょう。階段の向きを表すデータ値は、**0＝西、1＝東、2＝北、3＝南** です。
 
 
-[命令やブロックの使い方を日本語で見る](https://github.com/komoriyuta/minecraft-python-ja/blob/main/HELP.md)
+[命令やブロックの使い方を日本語で見る](https://github.com/komoriyuta/minecraft-education-python-ja/blob/main/HELP.md)
 
 ```package
-minecraft-python-ja=github:komoriyuta/minecraft-python-ja#v1.0.2
+minecraft-python-ja=github:komoriyuta/minecraft-education-python-ja#v1.0.3
 ```
